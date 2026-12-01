@@ -1,14 +1,14 @@
 pkgbase = blas-aocl
 	pkgdesc = AMD Optimizing CPU Libraries (Provides BLAS/CBLAS/LAPACK/LAPACKE system-wide)
 	pkgver = 1
-	pkgrel = 1
+	pkgrel = 2
 	epoch = 1
 	url = https://developer.amd.com/amd-aocl/
 	arch = x86_64
 	license = custom
 
 pkgname = blas-aocl-gcc
-	depends = aocl-gcc
+	depends = aocl-gcc>=6.0
 	provides = blas
 	provides = cblas
 	provides = lapack
@@ -19,7 +19,7 @@ pkgname = blas-aocl-gcc
 	conflicts = lapacke
 
 pkgname = blas64-aocl-gcc
-	depends = aocl-gcc
+	depends = aocl-gcc>=6.0
 	provides = blas64
 	provides = cblas64
 	provides = lapack64
@@ -30,7 +30,7 @@ pkgname = blas64-aocl-gcc
 	conflicts = lapacke64
 
 pkgname = blas-aocl-aocc
-	depends = aocl-aocc
+	depends = aocl-aocc>=6.0
 	provides = blas
 	provides = cblas
 	provides = lapack
@@ -41,7 +41,7 @@ pkgname = blas-aocl-aocc
 	conflicts = lapacke
 
 pkgname = blas64-aocl-aocc
-	depends = aocl-aocc
+	depends = aocl-aocc>=6.0
 	provides = blas64
 	provides = cblas64
 	provides = lapack64
